@@ -1,4 +1,4 @@
-important streamlit as st
+import streamlit as st
 
 # -----------------------------------
 # RING FRAME PRODUCTION ESTIMATOR
